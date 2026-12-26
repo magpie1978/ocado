@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#5d45be"><title>Ocado Shift Tracker</title><meta name="description" content="Track your Ocado shifts, gross pay and overtime."><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#overview"><span class="brandmark"><svg viewBox="0 0 36 36" fill="none"><path d="M8 17.5h20v12H8zM11 17.5V10a7 7 0 0114 0v7.5" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 23h8M18 20v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>shift<span class="brand-accent">ledger</span><small>OCADO TRACKER</small></span></a>
+  <div class="nav-caption">WORKSPACE</div><nav id="nav"></nav>
+  <div class="sidebar-bottom"><div class="cloud-card"><span class="cloud-icon" id="connection-icon"></span><div><strong id="connection-title">Private workspace</strong><small id="connection-detail">Connect to Supabase</small></div></div><button class="account" id="account"><span class="avatar" id="avatar">C</span><span class="account-text"><strong id="account-title">Your account</strong><small id="account-detail">Sign in to see shifts</small></span><span id="account-chevron"></span></button></div>
+</aside>
+<main class="main"><header class="topbar"><button class="icon-btn mobile-menu" id="menu" aria-label="Open navigation">☰</button><div class="breadcrumbs" id="breadcrumbs">Workspace <span>/</span> Overview</div><div class="top-actions"><div class="sync-badge" id="sync-badge"><span></span> Demo preview</div><button class="primary" id="add-shift"></button></div></header>
+<div class="content"><div id="demo-alert" class="demo-alert"><div><strong>You're viewing a sample dashboard.</strong> Sign in to load your imported Ocado shifts and earnings.</div><button id="login-banner" class="secondary">Sign in</button></div><div id="view" aria-live="polite"></div><footer>ShiftLedger · Personal gross pay tracker <span>UK time · GBP</span></footer></div></main>
+</div>
+<dialog id="dialog"><div id="dialog-body"></div></dialog><div id="toast" role="status"></div>
+<script src="pay.js"></script><script src="app.js" defer></script>
+</body></html>
